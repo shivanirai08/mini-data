@@ -17,7 +17,7 @@ export default function Header() {
             <span className="text-white font-bold text-base md:text-lg">MD</span>
           </div>
           <h1 className="text-base md:text-xl font-semibold text-text-primary">
-            Data Dashboard
+            Mini Data
           </h1>
         </div>
 

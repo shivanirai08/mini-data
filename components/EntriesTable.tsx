@@ -4,7 +4,13 @@ import React from 'react';
 import Button from './Button';
 import Breadcrumb from './Breadcrumb';
 import Badge from './Badge';
-import { FileText, Download, ClipboardList, Pencil, Trash2 } from 'lucide-react';
+import {
+  FileText,
+  Download,
+  ClipboardList,
+  Pencil,
+  Trash2,
+} from 'lucide-react';
 
 interface Entry {
   id: string;
@@ -66,22 +72,22 @@ export default function EntriesTable({
 
   return (
     <div className="flex h-full flex-col bg-bg-secondary">
-        {/* Breadcrumb and Export - Hidden on mobile */}
-        <div className="hidden md:flex items-center justify-between bg-bg-primary border-b border-border-primary px-8 py-6 pb-7">
-          <Breadcrumb items={breadcrumbItems} />
-          <Button variant="primary" size="md" onClick={onExport}>
-            <Download className="w-4 h-4 mr-2" />
-            Export Report
-          </Button>
-        </div>
+      {/* Breadcrumb and Export - Hidden on mobile */}
+      <div className="hidden md:flex items-center justify-between bg-bg-primary border-b border-border-primary px-8 py-6 pb-7">
+        <Breadcrumb items={breadcrumbItems} />
+        <Button variant="primary" size="md" onClick={onExport}>
+          <Download className="w-4 h-4 mr-2" />
+          Export Report
+        </Button>
+      </div>
 
-        {/* Mobile Title - Visible on mobile only */}
-        <div className="md:hidden bg-bg-primary border-b border-border-primary px-4 py-4">
-          <h2 className="text-lg font-semibold text-text-primary">
-            {item.title}
-          </h2>
-          <p className="text-sm text-text-tertiary mt-1">{item.code}</p>
-        </div>
+      {/* Mobile Title - Visible on mobile only */}
+      <div className="md:hidden bg-bg-primary border-b border-border-primary px-4 py-4">
+        <h2 className="text-lg font-semibold text-text-primary">
+          {item.title}
+        </h2>
+        <p className="text-sm text-text-tertiary mt-1">{item.code}</p>
+      </div>
 
       {/* Table Section */}
       <div className="flex-1 overflow-auto p-4 md:p-8">
@@ -95,6 +101,14 @@ export default function EntriesTable({
               <p className="mt-2 text-sm text-text-secondary">
                 Click &quot;Add Entry&quot; to record data for this item
               </p>
+              <Button
+                variant="primary"
+                size="md"
+                onClick={onAddEntry}
+                className="mt-4"
+              >
+                + Add Entry
+              </Button>
             </div>
           </div>
         ) : (
