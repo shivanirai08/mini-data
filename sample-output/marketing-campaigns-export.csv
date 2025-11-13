@@ -1,0 +1,8 @@
+Item Code,Item Title,Item Description,Entry Period,Entry Type,Entry Value,Entry Notes
+ITM001,Q1 Ad Spend,Total spend across all platforms,,,,
+ITM002,Social Media Engagement,"Likes, shares, and comments",,,,
+ITM003,Website Traffic,Unique visitors and page views,2024,Annual,125000,Total visitors for 2024
+ITM003,Website Traffic,Unique visitors and page views,2024-Q1,Quarterly,30000,First quarter data
+ITM003,Website Traffic,Unique visitors and page views,2024-Q2,Quarterly,35000,Second quarter data
+ITM003,Website Traffic,Unique visitors and page views,2023,Annual,110000,Previous year data
+1,Abcdefgh,qwerty,,,,

@@ -1,5 +1,3 @@
-// Data models for the Mini Data application
-
 export interface Group {
   id: string;
   name: string;

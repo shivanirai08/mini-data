@@ -1,0 +1,80 @@
+{
+  "group": {
+    "id": "1",
+    "name": "Marketing Campaigns",
+    "description": "Marketing and advertising data",
+    "createdAt": "2025-11-13T08:13:55.973Z",
+    "updatedAt": "2025-11-13T08:13:55.974Z"
+  },
+  "items": [
+    {
+      "id": "1",
+      "groupId": "1",
+      "code": "ITM001",
+      "title": "Q1 Ad Spend",
+      "description": "Total spend across all platforms",
+      "createdAt": "2025-11-13T08:13:55.974Z",
+      "updatedAt": "2025-11-13T08:13:55.974Z"
+    },
+    {
+      "id": "3",
+      "groupId": "1",
+      "code": "ITM003",
+      "title": "Website Traffic",
+      "description": "Unique visitors and page views",
+      "createdAt": "2025-11-13T08:13:55.974Z",
+      "updatedAt": "2025-11-13T08:13:55.974Z"
+    },
+    {
+      "id": "mhx5ybcmb43ohx8h0mn",
+      "groupId": "1",
+      "code": "1234",
+      "title": "Abcdefgh",
+      "description": "qwerty___",
+      "createdAt": "2025-11-13T08:24:52.726Z",
+      "updatedAt": "2025-11-13T08:50:51.611Z"
+    }
+  ],
+  "entries": [
+    {
+      "id": "1",
+      "itemId": "3",
+      "period": "2024",
+      "type": "Annual",
+      "value": "125000",
+      "notes": "Total visitors for 2024",
+      "createdAt": "2025-11-13T08:13:55.974Z",
+      "updatedAt": "2025-11-13T08:13:55.974Z"
+    },
+    {
+      "id": "2",
+      "itemId": "3",
+      "period": "2024-Q1",
+      "type": "Quarterly",
+      "value": "30000",
+      "notes": "First quarter data",
+      "createdAt": "2025-11-13T08:13:55.974Z",
+      "updatedAt": "2025-11-13T08:13:55.974Z"
+    },
+    {
+      "id": "3",
+      "itemId": "3",
+      "period": "2024-Q2",
+      "type": "Quarterly",
+      "value": "35000",
+      "notes": "Second quarter data",
+      "createdAt": "2025-11-13T08:13:55.974Z",
+      "updatedAt": "2025-11-13T08:13:55.974Z"
+    },
+    {
+      "id": "mhx63hpm2idvhz2o9b1",
+      "itemId": "3",
+      "period": "2025-Q1",
+      "type": "Annual",
+      "value": "1233456",
+      "notes": "hello",
+      "createdAt": "2025-11-13T08:28:54.250Z",
+      "updatedAt": "2025-11-13T08:28:54.250Z"
+    }
+  ]
+}

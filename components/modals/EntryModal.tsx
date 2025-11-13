@@ -98,10 +98,10 @@ export default function EntryModal({ isOpen, onClose, onSave, entry, itemId, ite
 
         {/* Item Information */}
         {item && (
-          <div className="bg-bg-tertiary border border-border-primary rounded-md p-3">
+          <div className="bg-bg-tertiary border border-border-primary rounded-md px-3 py-1">
             <p className="text-xs text-text-tertiary mb-1">{isEditMode ? 'Editing entry for:' : 'Adding entry for:'}</p>
             <p className="text-sm font-semibold text-text-primary">{item.title}</p>
-            <p className="text-xs text-text-tertiary font-mono mt-1">{item.code}</p>
+            <p className="text-xs text-text-tertiary font-mono">{item.code}</p>
           </div>
         )}
 
@@ -180,7 +180,7 @@ export default function EntryModal({ isOpen, onClose, onSave, entry, itemId, ite
         </div>
 
         {/* Action buttons */}
-        <div className="flex justify-end gap-3 pt-4">
+        <div className="flex justify-end gap-3 pt-0">
           <Button type="button" variant="outline" onClick={handleClose} disabled={isSaving}>
             Cancel
           </Button>

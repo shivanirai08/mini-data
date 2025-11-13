@@ -44,13 +44,14 @@ export default function Modal({ isOpen, onClose, title, children, size = 'md' }:
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
       {/* Overlay */}
       <div
-        className="absolute inset-0 bg-black bg-opacity-50 transition-opacity"
+        className="absolute inset-0 bg-black bg-opacity-40 transition-opacity"
         onClick={onClose}
+        style={{ backgroundColor: 'rgba(0, 0, 0, 0.4)' }}
       />
 
       {/* Modal Content */}
       <div
-        className={`relative bg-bg-primary rounded-lg shadow-xl ${sizeClasses[size]} w-full max-h-[90vh] overflow-hidden flex flex-col`}
+        className={`relative bg-bg-primary rounded-lg shadow-xl ${sizeClasses[size]} w-full max-h-[90vh] overflow-hidden flex flex-col z-10`}
       >
         {/* Header */}
         <div className="flex items-center justify-between px-6 py-4 border-b border-border-primary">
