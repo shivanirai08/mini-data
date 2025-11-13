@@ -30,7 +30,7 @@ export default function ItemList({
   return (
     <div className="p-3 space-y-2">
       {/* Header */}
-      <div className="flex items-center justify-between mb-2">
+      <div className="flex items-center justify-between mb-4">
         <h3 className="text-sm font-medium text-text-secondary">Items</h3>
         <button
           onClick={onAddItem}

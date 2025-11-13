@@ -100,26 +100,29 @@ export default function Home() {
   };
 
   return (
-    <div className="flex h-screen flex-col">
-      {/* Header */}
+    <div className="flex h-screen flex-col md:h-screen">
+      {/* Header - Always visible */}
       <Header />
 
-      {/* Main Content Area */}
-      <main className="flex flex-1 overflow-hidden">
-        {/* Sidebar with Groups and Items */}
-        <Sidebar
-          selectedGroup={selectedGroup}
-          onGroupChange={handleGroupChange}
-          items={items}
-          selectedItemId={selectedItemId}
-          onSelectItem={setSelectedItemId}
-          onAddItem={handleAddItem}
-          onEditItem={handleEditItem}
-          onDeleteItem={handleDeleteItem}
-        />
+      {/* Main Content Area - Responsive Layout */}
+      <main className="flex flex-1 flex-col md:flex-row md:overflow-hidden">
+        {/* Sidebar - Full width on mobile, fixed width on desktop */}
+        <div className="w-full md:w-72 md:overflow-y-auto md:overflow-hidden border-b md:border-b-0 md:border-r border-border-primary">
+          <Sidebar
+            selectedGroup={selectedGroup}
+            onGroupChange={handleGroupChange}
+            items={items}
+            selectedItemId={selectedItemId}
+            onSelectItem={setSelectedItemId}
+            onAddItem={handleAddItem}
+            onEditItem={handleEditItem}
+            onDeleteItem={handleDeleteItem}
+            onExport={handleExport}
+          />
+        </div>
 
-        {/* Entries Table - Right Panel */}
-        <div className="flex-1 overflow-hidden">
+        {/* Entries Table - Full width on mobile, flexible on desktop */}
+        <div className="flex-1 md:overflow-hidden">
           <EntriesTable
             groupName={selectedGroup}
             item={selectedItem}

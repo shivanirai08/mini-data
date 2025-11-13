@@ -66,10 +66,8 @@ export default function EntriesTable({
 
   return (
     <div className="flex h-full flex-col bg-bg-secondary">
-      {/* Header Section */}
-      <div className="bg-bg-primary border-b border-border-primary px-8 py-6">
-        {/* Breadcrumb and Export */}
-        <div className="flex items-center justify-between mb-4">
+        {/* Breadcrumb and Export - Hidden on mobile */}
+        <div className="hidden md:flex items-center justify-between bg-bg-primary border-b border-border-primary px-8 py-6 pb-7">
           <Breadcrumb items={breadcrumbItems} />
           <Button variant="primary" size="md" onClick={onExport}>
             <Download className="w-4 h-4 mr-2" />
@@ -77,14 +75,16 @@ export default function EntriesTable({
           </Button>
         </div>
 
-        {/* Page Title */}
-        <h1 className="text-3xl font-bold text-text-primary">
-          Entries for {item.title}
-        </h1>
-      </div>
+        {/* Mobile Title - Visible on mobile only */}
+        <div className="md:hidden bg-bg-primary border-b border-border-primary px-4 py-4">
+          <h2 className="text-lg font-semibold text-text-primary">
+            {item.title}
+          </h2>
+          <p className="text-sm text-text-tertiary mt-1">{item.code}</p>
+        </div>
 
       {/* Table Section */}
-      <div className="flex-1 overflow-auto p-8">
+      <div className="flex-1 overflow-auto p-4 md:p-8">
         {entries.length === 0 ? (
           <div className="flex h-full items-center justify-center">
             <div className="text-center">
